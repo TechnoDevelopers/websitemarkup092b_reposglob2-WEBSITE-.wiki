@@ -6,3 +6,5 @@ As current developers we're working on making our website: ncst.com.au/hub a bet
 
 Any references here may be simplified, edited or completely different, of course it will be simular to the original code but this is the public references
 
+**_ !!! DO NOT COPY!!! REFERENCE ONLY, HERE FOR USE SO YOU DO NOT HAVE TO USE INSPECTOR !!! DO NOT COPY!!!_**
+
